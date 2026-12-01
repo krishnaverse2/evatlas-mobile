@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "EvAtlas",
+    "slug": "evatlas",
+    "scheme": "evatlas",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "EvAtlas uses your location to find nearby chargers and share it in an emergency."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.evatlas.app"
+    },
+    "android": {
+      "package": "com.evatlas.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION"
+      ]
+    }
+  }
+}
