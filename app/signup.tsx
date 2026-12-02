@@ -531,12 +531,22 @@ export default function SignUpScreen() {
       >
         {/* Top Header Back Button & Status */}
         <View style={styles.topNav}>
-          <RoundBtn
-            icon="chevron-back"
-            onPress={() => router.back()}
-            size={42}
-            bgColor={c.white}
-          />
+          {router.canGoBack() ? (
+            <RoundBtn
+              icon="chevron-back"
+              onPress={() => {
+                if (router.canGoBack()) {
+                  router.back();
+                } else {
+                  router.replace('/(tabs)');
+                }
+              }}
+              size={42}
+              bgColor={c.white}
+            />
+          ) : (
+            <View style={{ width: 42, height: 42 }} />
+          )}
           {isSupabaseConfigured() && (
             <View style={styles.cloudBadge}>
               <Ionicons name="cloud-done" size={14} color="#059669" style={{ marginRight: 4 }} />

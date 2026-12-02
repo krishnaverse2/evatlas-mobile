@@ -83,7 +83,13 @@ export default function StationDetailScreen() {
         <View style={styles.topNav}>
           <RoundBtn
             icon="chevron-back"
-            onPress={() => router.back()}
+            onPress={() => {
+              if (router.canGoBack()) {
+                router.back();
+              } else {
+                router.replace('/(tabs)/explore');
+              }
+            }}
             size={42}
             bgColor={c.white}
           />

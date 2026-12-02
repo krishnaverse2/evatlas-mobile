@@ -11,6 +11,13 @@
       "distribution": "internal",
       "android": {
         "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://hzgpvgzlgbdehupxtzwy.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_EI1aJoh-BfHE9YnxrpEOOg_wRpwV-ag",
+        "EXPO_PUBLIC_SUPABASE_KEY": "sb_publishable_EI1aJoh-BfHE9YnxrpEOOg_wRpwV-ag",
+        "EXPO_PUBLIC_EMERGENCY_NUMBER": "112",
+        "EXPO_PUBLIC_ROADSIDE_NUMBER": "18002098282"
       }
     },
     "production": {

@@ -5,6 +5,7 @@
     "scheme": "evatlas",
     "version": "0.1.0",
     "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
     "userInterfaceStyle": "light",
     "plugins": [
       "expo-router",
@@ -15,7 +16,13 @@
         }
       ],
       "expo-asset",
-      "expo-font"
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF"
+        }
+      ]
     ],
     "ios": {
       "supportsTablet": false,
@@ -23,6 +30,10 @@
     },
     "android": {
       "package": "com.evatlas.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
       "permissions": [
         "ACCESS_FINE_LOCATION"
       ]

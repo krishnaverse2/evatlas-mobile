@@ -1,0 +1,74 @@
+
+# =====================================
+# Dependencies
+# =====================================
+node_modules/
+
+# =====================================
+# Expo
+# =====================================
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# =====================================
+# Android Build Files
+# =====================================
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/debug.keystore
+android/app/release.keystore
+
+# =====================================
+# iOS Build Files
+# =====================================
+ios/Pods/
+ios/build/
+ios/DerivedData/
+
+# =====================================
+# Environment Variables
+# =====================================
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Logs
+# =====================================
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# =====================================
+# Build Outputs
+# =====================================
+*.apk
+*.aab
+*.ipa
+
+# =====================================
+# IDE & Editor
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# Operating System
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# Temporary & Cache Files
+# =====================================
+.cache/
+*.tmp
+*.temp
