@@ -1,8 +1,10 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { View, Text, StyleSheet, Pressable, Modal, Linking } from 'react-native';
 import { Stack, router } from 'expo-router';
 import * as Location from 'expo-location';
+import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
+import AnimatedSplash from '../src/components/AnimatedSplash';
 import { set, syncStoreWithSupabase, getAuthUserId, setAuthUserId, updateUserProfile } from '../src/store';
 import {
   initSOSRealtimeListener,
@@ -21,6 +23,7 @@ import { c, r, shadows } from '../src/theme';
 
 export default function RootLayout() {
   const { incomingAlert } = useSOSStore();
+  const [showAnimatedSplash, setShowAnimatedSplash] = useState(true);
 
   useEffect(() => {
     (async () => {
@@ -200,6 +203,12 @@ export default function RootLayout() {
           </View>
         </View>
       </Modal>
+
+      {/* Animated Car & EvAtlas Splash Overlay */}
+      <StatusBar style="dark" />
+      {showAnimatedSplash && (
+        <AnimatedSplash onFinish={() => setShowAnimatedSplash(false)} />
+      )}
     </>
   );
 }
